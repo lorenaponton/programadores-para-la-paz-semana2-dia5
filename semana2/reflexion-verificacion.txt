@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Maryi Lorena Ponton Tenorio
+Fecha:30 de abril 2026
+Nombre de la rama:lorena-ponton
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -12,3 +12,7 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
 Respuesta:
+1. Puede ser falsa o incorrecta y generar confusión, lo que hace que otras personas tomen decisiones equivocadas. También puede afectar la reputación de quien la comparte. En algunos casos, puede causar problemas en la escuela, el trabajo o la comunidad. Por eso, se debe verificar la información para evitar errores y malentendidos. Es importante usar fuentes confiables antes de compartir datos. Esto ayuda a contribuir a una comunicación más segura y responsable.
+2.  Ayuda a proteger a una comunidad porque evita la difusión de información falsa y permite tomar decisiones basadas en datos correctos. También reduce la confusión y los malentendidos, evitando rumores que pueden causar miedo o conflictos. Fortalece la confianza entre las personas, mejora la comunicación y protege la reputación de quienes comparten la información. En general, promueve un entorno más seguro, informado y responsable.
+3. La accesibilidad es una forma de inclusión digital porque permite que todas las personas puedan usar la tecnología sin barreras. Facilita el acceso a la información a personas con diferentes capacidades y ayuda a quienes tienen discapacidades visuales, auditivas o motoras, permitiendo su participación en entornos digitales. También mejora la experiencia de uso para todos los usuarios y reduce la desigualdad en el acceso a la tecnología. En general, promueve la igualdad de oportunidades en internet y hace que el mundo digital sea más justo e inclusivo.
+4. El formulario “Participa” tiene relación con la participación ciudadana porque permite que las personas expresen sus ideas, opiniones o propuestas de forma organizada. Facilita la comunicación entre la comunidad y quienes toman decisiones, fomentando la participación activa en temas importantes. También ayuda a que más personas sean escuchadas y fortalece la democracia al dar espacio a la participación de la comunidad.
